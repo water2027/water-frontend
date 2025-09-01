@@ -7,8 +7,8 @@ export default antfu({
   rules: {
     'no-console': 'off',
   },
-  // ignores: [
-  //   'node_modules/',
-  //   'pnpm-lock.yaml'
-  // ]
+  ignores: [
+    'node_modules/',
+    'pnpm-lock.yaml',
+  ],
 })
