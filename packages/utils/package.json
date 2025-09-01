@@ -1,0 +1,9 @@
+{
+  "name": "@water-frontend/utils",
+  "version": "0.1.0",
+  "private": true,
+  "description": "local utils packages",
+  "author": "water2027",
+  "license": "MIT",
+  "main": "./src/index.ts"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "water-frontend",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.15.0",
+  "description": "",
+  "author": "water2027",
+  "license": "MIT",
+  "scripts": {
+    "preinstall": "husky init",
+    "lint": "eslint ./ --ext .ts,.tsx,.js,.jsx,.vue",
+    "lint:fix": "eslint ./ --ext .ts,.tsx,.js,.jsx,.vue --fix",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^5.2.1",
+    "@types/node": "^24.3.0",
+    "@unocss/eslint-plugin": "^66.5.0",
+    "eslint": "^9.34.0",
+    "eslint-plugin-format": "^1.0.1",
+    "husky": "^9.1.7",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.8.3"
+  }
+}

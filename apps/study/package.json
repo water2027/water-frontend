@@ -1,0 +1,14 @@
+{
+  "name": "@water2027-frontend/study",
+  "version": "0.1.0",
+  "private": true,
+  "description": "学习",
+  "author": "water2027",
+  "license": "MIT",
+  "scripts": {
+    "debug": "ts-node ./src/index.ts"
+  },
+  "dependencies": {
+    "@water-frontend/utils": "workspace:*"
+  }
+}
