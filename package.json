@@ -9,6 +9,7 @@
   "scripts": {
     "lint": "eslint ./ --ext .ts,.tsx,.js,.jsx,.vue",
     "lint:fix": "eslint ./ --ext .ts,.tsx,.js,.jsx,.vue --fix",
+    "cz": "cz",
     "prepare": "husky"
   },
   "devDependencies": {
@@ -17,6 +18,8 @@
     "@commitlint/config-conventional": "^19.8.1",
     "@types/node": "^24.3.0",
     "@unocss/eslint-plugin": "^66.5.0",
+    "commitizen": "^4.3.1",
+    "cz-conventional-changelog": "^3.3.0",
     "eslint": "^9.34.0",
     "eslint-plugin-format": "^1.0.1",
     "husky": "^9.1.7",
