@@ -1,3 +1,5 @@
 export default {
-  '*.ts': 'eslint',
+  '(*.js|*.jsx)': 'eslint',
+  '(*.ts|*.tsx)': 'eslint',
+  '*.vue': 'eslint',
 }
